@@ -1,59 +1,80 @@
-<h1 align="center">Hi 👋, I'm Haikal</h1>
+# Hi, I'm Haikal 👋
 
-<h3 align="center">
-  Computer Information Technology Student, Politeknik Negeri Lhokseumawe<br/>
-</h3>
+### Computer Network Engineering Student | Software Developer
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&width=600&lines=Frontend+Developer;Aspiring+Software+Engineer;Building+Modern+Web+Applications" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=haikal412006&label=Profile%20views&color=0e75b6&style=flat" />
-</p>
+I'm a Computer Network Engineering student at Politeknik Negeri Lhokseumawe, Indonesia, interested in software development, cloud technology, and blockchain.
 
 ---
 
 ### 🚀 About Me
 
-* 🎓 Computer Information Technology Student at Politeknik Negeri Lhokseumawe
-* 💻 Focused on Frontend Development
-* 🌱 Currently learning **HTML, CSS, JavaScript, Python, and Docker**
-* 🎯 Passionate about building real-world web applications
-* 🚀 Goal: To become a **Software Engineer**
+- 🎓 Computer Network Engineering (TRKJ) Student
+- 💻 Interested in application and web development
+- 🔥 Building applications with Flutter and Firebase
+- 🌐 Exploring web technologies and cloud computing
+- 🔗 Learning blockchain and smart contract development
+- 🎯 Continuously improving through real-world projects
+
+### 🛠️ Technologies & Tools
+
+**Programming Languages**
+- Dart
+- JavaScript
+- Python
+- Kotlin
+- Solidity
+
+**Frameworks & Platforms**
+- Flutter
+- Firebase
+- Android Jetpack Compose
+- Hardhat
+
+**Tools**
+- Git & GitHub
+- Visual Studio Code
+- Android Studio
 
 ---
 
-### 💼 Featured Project
+### 💼 Featured Projects
+
+#### 1. Smart Lab TIK
+A web-based laboratory information and reservation application for Politeknik Negeri Lhokseumawe.
+
+- Flutter Web
+- Firebase Authentication
+- Cloud Firestore
+
+🔗 [Live Demo](https://smart-lab-tik-6f2a7.web.app)  
+📁 [Source Code](https://github.com/Haikal412006/smart-lab-tik)
+
+#### 2. ChainTrace
+A blockchain-based product tracking application exploring transparency and traceability.
+
+- Solidity
+- Hardhat
+- Polygon Amoy
+
+#### 3. Arun HSE Operations
+An Android application project for Health, Safety, and Environment operations.
+
+- Kotlin
+- Jetpack Compose
 
 ---
 
-### 📊 GitHub Statistics
+### 📈 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=haikal412006&show_icons=true&theme=tokyonight&hide_border=true&title_color=00F7FF" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=haikal412006&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haikal412006&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+I use GitHub to document my learning journey, manage projects, and collaborate on software development.
 
 ---
 
-### 🌐 Connect
+### 📫 Connect With Me
 
-<p align="center">
-  <a href="mailto:hmhd84100@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://instagram.com/haaikal19_">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-</p>
+- GitHub: [@Haikal412006](https://github.com/Haikal412006)
+- Location: Indonesia
 
 ---
 
-### ⚡ Personal Note
-
-> I enjoy turning ideas into real web applications and continuously improving my skills through hands-on projects.
+*Learning, building, and improving one project at a time.*
